@@ -1,0 +1,28 @@
+name: tests
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  schedule:
+    # monthly, to catch changes in the compiler and libraries
+    # min hour day-of-month month day-of-week
+    - cron: "0 0 1 * *"
+  workflow_dispatch:
+
+jobs:
+  tests:
+    name: Compile
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install GLib
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pkg-config libglib2.0-dev
+
+      - name: Compile everything
+        run: ./check.sh

@@ -12,7 +12,7 @@ Programming* (UNP), modified by Allen Downey.  The files are:
 * `str_cli08.c`: Provides a simple TCP client that reads from the
   command line, sends a query to the server, and prints the response.
 
-* `str_echo08.c`: Modified version of Stevens's echo sever that
+* `str_echo08.c`: Modified version of Stevens's echo server that
 implements a super basic arithmetic server.
 
 * `unp.h`: Header file with declaration for the functions in the UNP library.
@@ -42,13 +42,15 @@ In another window, connect to it:
 
 Type a mathematical expression like 1+2.  The reply should be 3.
 
-3) Find a partner, and try to connect to each other's servers.  You
-can get your IP address by running ipconfig.  If you are running a
+3) If you have a second computer on the same network, try to connect to
+the server from there.  You can get the server's IP address by running
+`ip addr` on Linux or `ifconfig` on a Mac.  If you are running a
 firewall, you might find that you cannot connect.
 
 One way to get around firewalls is to make every new service look like
 web traffic.  Modify the server and client to use port 80 and see if
-that gets through (see `SERV_PORT` in `unp.h`).
+that gets through (see `SERV_PORT` in `unp.h`).  On most systems, you have to run the
+server with `sudo` to use port 80.
 
 4) Modify the server code to implement a minimal web
 server.  You should be able to handle some kind of GET request, and

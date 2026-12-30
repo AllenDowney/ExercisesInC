@@ -4,7 +4,7 @@ Copyright 2016 Allen Downey
 License: Creative Commons Attribution-ShareAlike 3.0
 
 Started with ex-ghashtable-3.c from
-http://www.ibm.com/developerworks/linux/tutorials/l-glib/section5.html
+https://web.archive.org/web/20170104034507/http://www.ibm.com/developerworks/linux/tutorials/l-glib/
 
 Note: this version leaks memory.
 

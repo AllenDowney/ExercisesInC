@@ -10,3 +10,6 @@ exercises/ex12/counter
 exercises/ex13/word_count
 exercises/web_server/tcpcli01
 exercises/web_server/tcpserv01
+
+# Local solutions and other files that aren't published
+private/

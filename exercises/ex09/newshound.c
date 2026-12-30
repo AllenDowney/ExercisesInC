@@ -26,14 +26,14 @@ int main(int argc, char *argv[])
         fprintf(stderr, "Usage: %s <search phrase>\n", argv[0]);
         return 1;
     }
-    const char *PYTHON = "/usr/bin/python2";
+    const char *PYTHON = "/usr/bin/python3";
     const char *SCRIPT = "rssgossip.py";
     char *feeds[] = {
-        "http://www.nytimes.com/services/xml/rss/nyt/Africa.xml",
-        "http://www.nytimes.com/services/xml/rss/nyt/Americas.xml",
-        "http://www.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
-        "http://www.nytimes.com/services/xml/rss/nyt/Europe.xml",
-        "http://www.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml"
+        "https://rss.nytimes.com/services/xml/rss/nyt/Africa.xml",
+        "https://rss.nytimes.com/services/xml/rss/nyt/Americas.xml",
+        "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
+        "https://rss.nytimes.com/services/xml/rss/nyt/Europe.xml",
+        "https://rss.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml"
     };
     int num_feeds = 5;
     char *search_phrase = argv[1];

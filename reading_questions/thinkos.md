@@ -40,7 +40,7 @@ the error messages you get might look very different.  Why?
 
 ### Virtual memory
 
-1) The Georgian alphabet has 33 letters.  How many bit are needed to specify a letter?
+1) The Georgian alphabet has 33 letters.  How many bits are needed to specify a letter?
 
 2) In the UTF-16 character encoding, the binary representation of a character can take up to 32 bits.  
 Ignoring the details of the encoding scheme, how many different characters can be represented?
@@ -57,7 +57,7 @@ Ignoring the details of the encoding scheme, how many different characters can b
 
 8) What is a context switch?
 
-In this directory, you should find a subdirectory named `aspace` that contains `aspace.c`.  Run it on your computer and compare your results to mine.
+The directory [`examples/aspace`](../examples/aspace) contains `aspace.c`.  Run it on your computer and compare your results to mine.
   
 1) Add a second call to `malloc` and check whether the heap on your system grows up (toward larger addresses).  
 
@@ -73,7 +73,7 @@ How much space is there between them?  Hint: Google knows how to subtract hexade
 ### Files and file systems
 
 1) What abstractions do file systems provide?  Give an example of something that is logically 
-true about files systems but not true of their implementations.
+true about file systems but not true of their implementations.
 
 2) What information do you imagine is stored in an `OpenFileTableEntry`?
 
@@ -83,7 +83,7 @@ true about files systems but not true of their implementations.
 Then a power cut crashes your computer.  After you restore power and reboot the computer, you find that the 
 file you wrote is not there.  What happened?
 
-5) Can you think of one advantage of a File Allocation Table over a UNIX inode?  Or an advantage of a inode over a FAT?
+5) Can you think of one advantage of a File Allocation Table over a UNIX inode?  Or an advantage of an inode over a FAT?
 
 6) What is overhead?  What is fragmentation?
 
@@ -91,7 +91,7 @@ file you wrote is not there.  What happened?
 
 If you would like to learn more about file systems, a good next step is to learn about journaling file systems.  
 Start with [this Wikipedia article](https://en.wikipedia.org/wiki/Journaling_file_system), then 
-[Anatomy of Linux Journaling File Systems](http://www.ibm.com/developerworks/library/l-journaling-filesystems/index.html).  
+[Anatomy of Linux Journaling File Systems](https://web.archive.org/web/20160604105829/http://www.ibm.com/developerworks/library/l-journaling-filesystems/index.html).  
 Also consider reading [this USENIX paper](https://www.usenix.org/legacy/event/usenix05/tech/general/full_papers/prabhakaran/prabhakaran.pdf).
 
 
@@ -148,7 +148,7 @@ memory a process has.  Which processes are using the most memory?
 4) What's wrong with allocating a large number of small chunks?  What can you do to mitigate the problem?
 
 If you want to know more about how malloc works, read 
-[Doug Lea's paper about dlmalloc](http://gee.cs.oswego.edu/dl/html/malloc.html)
+[Doug Lea's paper about dlmalloc](https://gee.cs.oswego.edu/dl/html/malloc.html)
 
 
 
@@ -180,7 +180,7 @@ different cache sizes.
 Run the cache code on your laptop or another computer and see if you can infer the cache size and block size.  
 If you can find the technical specifications for your computer, see if your inferences are right.
 
-1) In this directory you should find a subdirectory named `cache` that contains `cache.c` and supporting files.  Read `cache.c`, then run `make` and `./cache`.
+1) The directory [`examples/cache`](../examples/cache) contains `cache.c` and supporting files.  Read `cache.c`, then run `make` and `./cache`.
 
 2) Run `python graph_data.py` to see the results.  What can you infer about the cache structure on your computer?
 
@@ -209,11 +209,11 @@ When I make French toast, I usually make a batch of 12 slices.  But my griddle o
 
 ### POSIX threads and mutexes
 
-As you read Chapter 9, you should compile and run the example code.  By the nature of multi-threaded programs, you results will probably be different from mine, possibly in interesting ways.
+As you read Chapter 9, you should compile and run the example code.  By the nature of multi-threaded programs, your results will probably be different from mine, possibly in interesting ways.
 
 1) Why does each thread have its own stack?
 
-2) What does the `gcc flag -lpthread` do?
+2) What does the `gcc` flag `-lpthread` do?
 
 3) What does the argument of `pthread_exit` do?
 
@@ -250,7 +250,3 @@ the queue in an inconsistent state.
 
 
  
-## Chapter 11
-
-
-### Semaphores in C

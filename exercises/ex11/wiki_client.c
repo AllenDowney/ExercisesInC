@@ -58,7 +58,7 @@ int main(int argc, char *argv[])
     d_sock = open_socket("en.wikipedia.org", "80");
 
     /* request the resource */
-    sprintf(buf, "GET /wiki/%s http/1.1\r\n", argv[1]);
+    sprintf(buf, "GET /wiki/%s HTTP/1.1\r\n", argv[1]);
     say(d_sock, buf);
 
     /* send host name and required blank line */

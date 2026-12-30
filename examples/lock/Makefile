@@ -4,9 +4,6 @@ badlock: lock.c main.c
 goodlock: lock_bts.s main.c
 	gcc -Wall main.c lock_bts.s -o goodlock
 
-pthreadlock: mutex.c main.c
-	gcc -Wall main.c mutex.c -o pthreadlock
-
 example: example.c
 	gcc -Wall example.c -o example -lpthread
 

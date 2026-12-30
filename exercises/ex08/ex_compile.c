@@ -1,6 +1,6 @@
 /* Simple example using Glib.
 
-From http://www.ibm.com/developerworks/linux/tutorials/l-glib/
+From https://web.archive.org/web/20170104034507/http://www.ibm.com/developerworks/linux/tutorials/l-glib/
 
 */
 

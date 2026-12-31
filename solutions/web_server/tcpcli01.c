@@ -1,5 +1,7 @@
 #include	"unp.h"
 
+void send_get(int sockfd);
+
 int main(int argc, char **argv)
 {
     int	sockfd;

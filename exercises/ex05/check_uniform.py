@@ -3,7 +3,7 @@
 """Read floating point values and plot their CDF.
 
 Copyright 2016 Allen B. Downey
-License: GNU GPLv3 http://www.gnu.org/licenses/gpl.html
+License: MIT License https://opensource.org/licenses/MIT
 """
 
 from __future__ import print_function, division

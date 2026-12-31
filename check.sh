@@ -5,6 +5,9 @@
 # incomplete or contain deliberate errors, so this doesn't run them (except the
 # unit tests in ex04) or report warnings.
 #
+# GCC 14 turned several old warnings into errors, so we ask older versions to
+# treat them the same way.
+#
 # Works on a temporary copy. Needs gcc, make, pkg-config and GLib.
 
 cd "$(dirname "$0")" || exit 1
@@ -16,10 +19,19 @@ cd "$tmp" || exit 1
 fail=0
 glib=$(pkg-config --cflags glib-2.0) || exit 1
 
+strict="-Werror=implicit-function-declaration -Werror=implicit-int
+    -Werror=int-conversion -Werror=incompatible-pointer-types"
+
 n=0
 while IFS= read -r f; do
     n=$((n + 1))
-    if ! gcc -w $glib -c "$f" -o /dev/null; then
+    case $f in
+        # exercises where the reader finds the errors or writes the missing
+        # functions, so allow the errors that used to be warnings
+        ./examples/strfilter.c | ./examples/modf.c) flags=-fpermissive ;;
+        *) flags=$strict ;;
+    esac
+    if ! gcc -w $flags $glib -c "$f" -o /dev/null; then
         echo "FAILED: $f"
         fail=1
     fi

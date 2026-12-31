@@ -1,7 +1,7 @@
 /* Example code for Software Systems at Olin College.
 
 Copyright 2018 Allen Downey
-License: Creative Commons Attribution-ShareAlike 3.0
+License: MIT License https://opensource.org/licenses/MIT
 
 1) Write a function called `get_int_part` that takes as parameters
 an array of doubles and the integer number of elements in the array.

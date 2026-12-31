@@ -1,5 +1,7 @@
 #include	"unp.h"
 
+void handle_request(int sockfd);
+
 char *reply = "HTTP/1.0 200 OK\r\n"
     "\r\n"
     "<body>1111</body>\r\n"

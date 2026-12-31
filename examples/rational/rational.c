@@ -1,7 +1,7 @@
 /* Example code for Exercises in C.
 
 Copyright 2019 Allen Downey
-License: Creative Commons Attribution-ShareAlike 3.0
+License: MIT License https://opensource.org/licenses/MIT
 
 */
 

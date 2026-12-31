@@ -17,7 +17,7 @@ void error(char* msg)
 
 int beers = 2000000;
 
-void* drink_lots()
+void* drink_lots(void* arg)
 {
     for (int i = 0; i < 100000; i++) {
         beers = beers - 1;
@@ -28,7 +28,7 @@ void* drink_lots()
 
 pthread_mutex_t beers_lock = PTHREAD_MUTEX_INITIALIZER;
 
-void* drink_safely()
+void* drink_safely(void* arg)
 {
     for (int i = 0; i < 100000; i++) {
         pthread_mutex_lock(&beers_lock);
@@ -39,7 +39,7 @@ void* drink_safely()
     return NULL;
 }
 
-void* drink_alone()
+void* drink_alone(void* arg)
 {
     pthread_mutex_lock(&beers_lock);
     for (int i = 0; i < 100000; i++) {

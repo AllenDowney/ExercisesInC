@@ -10,7 +10,7 @@ https://www.tutorialspoint.com/c_standard_library/string_h.htm
 2) Remove the TODO comment.
 
 Copyright 2017 Allen Downey
-License: Creative Commons Attribution-ShareAlike 3.0
+License: MIT License https://opensource.org/licenses/MIT
 
 */
 

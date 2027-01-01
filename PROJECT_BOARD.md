@@ -17,7 +17,7 @@ Numbered tasks with permanent numbers; add new tasks at the end.
 - [x] 4. Text: typos, dead links, class-only instructions, and dated tools (Atom, Valkyrie, Python 2). `newshound.c` now uses Python 3 and the current New York Times feed addresses; `wiki_client.c` gets a valid reply
 - [x] 5. README: who it's for, table of exercises, what to install, how to compile, license
 - [x] 6. Description and topics. No separate site: GitHub shows the Markdown, and there are no notebooks
-- [ ] 7. Tag `2026-refresh` after Allen's review
+- [x] 7. Tagged `2026-refresh` (Allen reviewed it, 2027-01-01)
 
 ### Open items
 
